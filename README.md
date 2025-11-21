@@ -1,3 +1,6 @@
+# Note: This repository is for indicating components used in Sakura Cloud and is not used for development. All pull requests will be closed without review.
+
+
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/8914/badge)](https://www.bestpractices.dev/projects/8914)
 
 COCONUT Secure VM Service Module
